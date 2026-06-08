@@ -5,7 +5,7 @@ go 1.26
 require (
 	github.com/gorilla/mux v1.8.1
 	github.com/hashicorp/terraform-json v0.27.2
-	github.com/praetorian-inc/titus v1.2.0
+	github.com/praetorian-inc/titus v1.2.1
 	github.com/sirupsen/logrus v1.9.4
 	golang.org/x/text v0.37.0
 	google.golang.org/adk v1.3.0
