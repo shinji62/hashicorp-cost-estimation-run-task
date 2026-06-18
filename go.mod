@@ -5,7 +5,7 @@ go 1.26
 require (
 	github.com/gorilla/mux v1.8.1
 	github.com/hashicorp/terraform-json v0.27.2
-	github.com/praetorian-inc/titus v1.2.0
+	github.com/praetorian-inc/titus v1.2.4
 	github.com/sirupsen/logrus v1.9.4
 	golang.org/x/text v0.37.0
 	google.golang.org/adk v1.3.0
@@ -55,7 +55,13 @@ require (
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
 	github.com/jackc/pgx/v5 v5.7.2 // indirect
+	github.com/klauspost/compress v1.18.5 // indirect
+	github.com/xdg-go/pbkdf2 v1.0.0 // indirect
+	github.com/xdg-go/scram v1.2.0 // indirect
+	github.com/xdg-go/stringprep v1.0.4 // indirect
+	github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78 // indirect
 	github.com/zclconf/go-cty v1.16.4 // indirect
+	go.mongodb.org/mongo-driver/v2 v2.6.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.68.0 // indirect
 	go.opentelemetry.io/otel v1.43.0 // indirect
